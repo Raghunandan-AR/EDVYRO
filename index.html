@@ -1,0 +1,746 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kesar Bakes — Freshly Baked Happiness, Made With Love</title>
+  <meta
+    name="description"
+    content="Kesar Bakes is a warm, homemade bakery crafting small-batch cakes, cupcakes, brownies, butter cookies, and custom birthday cakes."
+  />
+
+  <!-- Google Fonts: Playfair Display for elegant headings, Plus Jakarta Sans for clean body text -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Header & Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="Kesar Bakes Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <circle cx="18" cy="18" r="17" fill="#FFF3DF" stroke="#D97706" stroke-width="1.5" />
+            <path
+              d="M18 8C19.8 11.2 21.5 13.4 21.5 16.2C21.5 18.4 19.9 20 18 20C16.1 20 14.5 18.4 14.5 16.2C14.5 13.4 16.2 11.2 18 8Z"
+              fill="#D97706"
+            />
+            <path
+              d="M10.5 14.5C13.3 15.2 15.2 16.6 16.2 18.8C15.1 20.5 13 20.9 11.4 19.7C9.9 18.5 9.6 16.5 10.5 14.5Z"
+              fill="#F59E0B"
+            />
+            <path
+              d="M25.5 14.5C22.7 15.2 20.8 16.6 19.8 18.8C20.9 20.5 23 20.9 24.6 19.7C26.1 18.5 26.4 16.5 25.5 14.5Z"
+              fill="#F59E0B"
+            />
+            <path
+              d="M12 24.5C14.5 23 21.5 23 24 24.5"
+              stroke="#4A2C2A"
+              stroke-width="2"
+              stroke-linecap="round"
+            />
+            <path
+              d="M14.5 27.5H21.5"
+              stroke="#4A2C2A"
+              stroke-width="1.8"
+              stroke-linecap="round"
+            />
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Kesar Bakes</span>
+          <span class="brand-tagline">Home Bakery</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#menu" class="nav-link">Menu</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#reviews" class="nav-link">Reviews</a></li>
+          <li><a href="#contact" class="nav-link nav-cta">Contact</a></li>
+        </ul>
+      </nav>
+
+      <button
+        type="button"
+        class="mobile-menu-btn"
+        id="mobileMenuBtn"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobileNav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-nav" id="mobileNav" aria-label="Mobile Navigation" hidden>
+      <ul class="mobile-nav-list">
+        <li><a href="#home" class="mobile-nav-link">Home</a></li>
+        <li><a href="#menu" class="mobile-nav-link">Menu</a></li>
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#reviews" class="mobile-nav-link">Reviews</a></li>
+        <li><a href="#contact" class="mobile-nav-link mobile-nav-cta">Contact &amp; Order</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow-pill">Small-Batch Home Bakery</span>
+          <h1 class="hero-title">Freshly Baked Happiness, Made With Love</h1>
+          <p class="hero-description">
+            Welcome to Kesar Bakes, where every cake, cupcake, and cookie is handcrafted from
+            scratch in our home kitchen using pure butter, real saffron, and time-honoured recipes.
+          </p>
+          <div class="hero-actions">
+            <a href="#menu" class="btn btn-primary">Explore Our Menu</a>
+            <a href="#contact" class="btn btn-secondary">Order Now</a>
+          </div>
+          <ul class="hero-highlights" aria-label="Bakery highlights">
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              100% Homemade
+            </li>
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              Baked Fresh to Order
+            </li>
+            <li>
+              <span class="highlight-dot" aria-hidden="true"></span>
+              Custom Celebrations
+            </li>
+          </ul>
+        </div>
+
+        <div class="hero-media">
+          <div class="hero-image-frame">
+            <img
+              src="images/hero-bakery.jpg"
+              alt="Freshly baked homemade layered cake and pastries from Kesar Bakes on a sunlit table"
+              class="hero-image"
+              width="800"
+              height="600"
+            />
+          </div>
+          <div class="hero-badge" aria-hidden="true">
+            <span class="hero-badge-title">Baked Daily</span>
+            <span class="hero-badge-sub">Pure Butter &amp; Saffron</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="section menu-section" id="menu">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Our Signature Menu</span>
+          <h2 class="section-title">Handcrafted Treats for Every Craving</h2>
+          <p class="section-subtitle">
+            Prepared fresh in small batches with premium ingredients and zero preservatives.
+          </p>
+        </div>
+
+        <div class="menu-grid">
+          <!-- Product 1 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img
+                src="images/chocolate-truffle-cake.jpg"
+                alt="Rich homemade Chocolate Truffle Cake with dark chocolate ganache"
+                class="product-image"
+                loading="lazy"
+                width="600"
+                height="450"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-header">
+                <h3 class="product-title">Chocolate Truffle Cake</h3>
+                <span class="product-price">₹850</span>
+              </div>
+              <p class="product-desc">
+                Moist dark chocolate sponge layered with silky, slow-whisked chocolate ganache.
+              </p>
+              <div class="product-footer">
+                <span class="product-weight">500g</span>
+                <button
+                  type="button"
+                  class="btn btn-card order-product-btn"
+                  data-product="Chocolate Truffle Cake"
+                >
+                  Order
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img
+                src="images/red-velvet-cake.jpg"
+                alt="Classic homemade Red Velvet Cake with cream cheese frosting"
+                class="product-image"
+                loading="lazy"
+                width="600"
+                height="450"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-header">
+                <h3 class="product-title">Red Velvet Cake</h3>
+                <span class="product-price">₹950</span>
+              </div>
+              <p class="product-desc">
+                Tender cocoa-kissed crimson sponge finished with whipped cream cheese frosting.
+              </p>
+              <div class="product-footer">
+                <span class="product-weight">500g</span>
+                <button
+                  type="button"
+                  class="btn btn-card order-product-btn"
+                  data-product="Red Velvet Cake"
+                >
+                  Order
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img
+                src="images/vanilla-cupcakes.jpg"
+                alt="Golden Vanilla Cupcakes topped with swirled buttercream frosting"
+                class="product-image"
+                loading="lazy"
+                width="600"
+                height="450"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-header">
+                <h3 class="product-title">Vanilla Cupcakes</h3>
+                <span class="product-price">₹480</span>
+              </div>
+              <p class="product-desc">
+                Light, fluffy Madagascar vanilla bean cupcakes crowned with velvety buttercream.
+              </p>
+              <div class="product-footer">
+                <span class="product-weight">Box of 6</span>
+                <button
+                  type="button"
+                  class="btn btn-card order-product-btn"
+                  data-product="Vanilla Cupcakes"
+                >
+                  Order
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img
+                src="images/brownies.jpg"
+                alt="Stacked fudgy dark chocolate brownies with crackly tops"
+                class="product-image"
+                loading="lazy"
+                width="600"
+                height="450"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-header">
+                <h3 class="product-title">Brownies</h3>
+                <span class="product-price">₹420</span>
+              </div>
+              <p class="product-desc">
+                Dense, fudgy dark chocolate brownies with signature crackle tops and rich cocoa depth.
+              </p>
+              <div class="product-footer">
+                <span class="product-weight">Box of 6</span>
+                <button
+                  type="button"
+                  class="btn btn-card order-product-btn"
+                  data-product="Brownies"
+                >
+                  Order
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 5 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img
+                src="images/butter-cookies.jpg"
+                alt="Golden homemade piped butter cookies on a ceramic plate"
+                class="product-image"
+                loading="lazy"
+                width="600"
+                height="450"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-header">
+                <h3 class="product-title">Butter Cookies</h3>
+                <span class="product-price">₹350</span>
+              </div>
+              <p class="product-desc">
+                Crisp-edged, melt-in-your-mouth pure butter cookies ideal for evening chai or gifting.
+              </p>
+              <div class="product-footer">
+                <span class="product-weight">250g Tin</span>
+                <button
+                  type="button"
+                  class="btn btn-card order-product-btn"
+                  data-product="Butter Cookies"
+                >
+                  Order
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 6 -->
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img
+                src="images/custom-birthday-cake.jpg"
+                alt="Elegant custom homemade birthday cake with cream frosting and fresh berries"
+                class="product-image"
+                loading="lazy"
+                width="600"
+                height="450"
+              />
+            </div>
+            <div class="product-body">
+              <div class="product-header">
+                <h3 class="product-title">Custom Birthday Cakes</h3>
+                <span class="product-price">₹1,200</span>
+              </div>
+              <p class="product-desc">
+                Bespoke celebration cakes tailored to your favourite flavours, colours, and theme.
+              </p>
+              <div class="product-footer">
+                <span class="product-weight">Starting 1kg</span>
+                <button
+                  type="button"
+                  class="btn btn-card order-product-btn"
+                  data-product="Custom Birthday Cakes"
+                >
+                  Order
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Special Offers Banner -->
+    <section class="section offers-section" aria-label="Special Offer">
+      <div class="container">
+        <div class="offer-banner">
+          <div class="offer-content">
+            <span class="offer-badge">First Order Welcome Treat</span>
+            <h2 class="offer-title">Sweeten Your Celebrations!</h2>
+            <p class="offer-subtitle">Get 10% OFF on your first order.</p>
+          </div>
+          <div class="offer-action">
+            <a href="#contact" class="btn btn-offer">Shop Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us (About) Section -->
+    <section class="section about-section" id="about">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Why Choose Us</span>
+          <h2 class="section-title">The Warmth of a Home Kitchen</h2>
+          <p class="section-subtitle">
+            Every dessert leaves our oven with honest ingredients, thoughtful craft, and personal care.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M3 10.5L12 3l9 7.5" />
+                <path d="M5 9.5V20a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V9.5" />
+                <path d="M9.5 21v-6a2.5 2.5 0 0 1 5 0v6" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Fresh Homemade Goodness</h3>
+            <p class="feature-desc">
+              Baked fresh to order in our clean home kitchen—never frozen, stocked, or mass-produced.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" />
+                <path d="M9 12l2 2 4-4" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Premium Ingredients</h3>
+            <p class="feature-desc">
+              We bake exclusively with pure butter, rich couverture chocolate, farm dairy, and real saffron.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9" />
+                <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Customised Designs</h3>
+            <p class="feature-desc">
+              From minimalist florals to joyful birthday themes, we personalise flavours and designs for you.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z" />
+              </svg>
+            </div>
+            <h3 class="feature-title">Made With Love</h3>
+            <p class="feature-desc">
+              Crafted in small batches with patience, warmth, and genuine care for your happiest moments.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews Section -->
+    <section class="section reviews-section" id="reviews">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-eyebrow">Customer Reviews</span>
+          <h2 class="section-title">Sweet Words From Happy Tables</h2>
+          <p class="section-subtitle">
+            Nothing makes us happier than being part of your birthdays, anniversaries, and tea-time traditions.
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="review-quote">
+              “Ordered the Chocolate Truffle Cake for my mother’s birthday and everyone asked where it
+              was from! So moist, rich, and not overly sweet—it tasted truly homemade.”
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">AS</div>
+              <div>
+                <p class="author-name">Ananya Sharma</p>
+                <p class="author-meta">Birthday Cake Order</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="review-quote">
+              “The brownies and butter cookies disappeared within an hour at our family get-together.
+              You can immediately taste the pure butter and quality chocolate in every bite.”
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">RK</div>
+              <div>
+                <p class="author-name">Rohan Kulkarni</p>
+                <p class="author-meta">Brownies &amp; Cookies</p>
+              </div>
+            </div>
+          </article>
+
+          <article class="review-card">
+            <div class="review-stars" aria-label="5 out of 5 stars">
+              <span aria-hidden="true">★★★★★</span>
+            </div>
+            <blockquote class="review-quote">
+              “Kesar Bakes designed a custom floral Red Velvet Cake for our anniversary. It looked
+              stunning on the table and the cream cheese frosting was light as a cloud.”
+            </blockquote>
+            <div class="review-author">
+              <div class="author-avatar" aria-hidden="true">MN</div>
+              <div>
+                <p class="author-name">Meera Nair</p>
+                <p class="author-meta">Custom Anniversary Cake</p>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Order Enquiry Form Section -->
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-eyebrow">Place an Enquiry</span>
+          <h2 class="section-title">Let’s Bake Something Special for You</h2>
+          <p class="contact-lead">
+            Planning a birthday, family dinner, or weekend treat? Fill out the enquiry form with
+            your preferences and we’ll help plan your fresh homemade bake.
+          </p>
+
+          <div class="contact-details-card">
+            <div class="contact-detail-item">
+              <span class="detail-label">Baking Hours (Fictional)</span>
+              <span class="detail-value">Tuesday – Sunday, 9:00 AM – 7:00 PM</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Advance Notice</span>
+              <span class="detail-value">24 hours for classics • 3 days for custom cakes</span>
+            </div>
+            <div class="contact-detail-item">
+              <span class="detail-label">Demo Notice</span>
+              <span class="detail-value">
+                This is a portfolio demo form—submissions are validated locally in your browser and
+                are not sent to any server.
+              </span>
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card">
+          <form id="orderEnquiryForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="fullName"
+                  name="fullName"
+                  placeholder="e.g., Priya Verma"
+                  required
+                  autocomplete="name"
+                  aria-describedby="fullNameError"
+                />
+                <span class="error-message" id="fullNameError" role="alert"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="required-mark" aria-hidden="true">*</span></label>
+                <input
+                  type="tel"
+                  id="phone"
+                  name="phone"
+                  placeholder="e.g., 9876543210"
+                  required
+                  autocomplete="tel"
+                  aria-describedby="phoneError"
+                />
+                <span class="error-message" id="phoneError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address <span class="required-mark" aria-hidden="true">*</span></label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="e.g., priya@example.com"
+                required
+                autocomplete="email"
+                aria-describedby="emailError"
+              />
+              <span class="error-message" id="emailError" role="alert"></span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="product">Select Cake / Product</label>
+                <select id="product" name="product">
+                  <option value="Chocolate Truffle Cake">Chocolate Truffle Cake (₹850)</option>
+                  <option value="Red Velvet Cake">Red Velvet Cake (₹950)</option>
+                  <option value="Vanilla Cupcakes">Vanilla Cupcakes (₹480)</option>
+                  <option value="Brownies">Brownies (₹420)</option>
+                  <option value="Butter Cookies">Butter Cookies (₹350)</option>
+                  <option value="Custom Birthday Cakes">Custom Birthday Cakes (₹1,200+)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="quantity">Quantity</label>
+                <input
+                  type="number"
+                  id="quantity"
+                  name="quantity"
+                  min="1"
+                  max="50"
+                  value="1"
+                  aria-describedby="quantityError"
+                />
+                <span class="error-message" id="quantityError" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="deliveryDate">Preferred Delivery Date</label>
+              <input type="date" id="deliveryDate" name="deliveryDate" />
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="3"
+                placeholder="Share flavour notes, eggless preference, cake message, or custom design ideas..."
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-submit">
+              Submit Order Enquiry
+            </button>
+          </form>
+
+          <!-- Local Confirmation Message -->
+          <div class="form-success" id="formSuccess" role="status" aria-live="polite" hidden>
+            <div class="success-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                <polyline points="22 4 12 14.01 9 11.01" />
+              </svg>
+            </div>
+            <h3 class="success-title">Thank You for Your Enquiry!</h3>
+            <p class="success-text" id="successSummary"></p>
+            <p class="success-note">
+              Note: This is a front-end demonstration only—no order data was sent to a backend server.
+            </p>
+            <button type="button" class="btn btn-secondary" id="resetFormBtn">
+              Send Another Enquiry
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#home" class="brand-logo footer-logo" aria-label="Kesar Bakes Home">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="18" cy="18" r="17" fill="#FFF3DF" stroke="#D97706" stroke-width="1.5" />
+              <path
+                d="M18 8C19.8 11.2 21.5 13.4 21.5 16.2C21.5 18.4 19.9 20 18 20C16.1 20 14.5 18.4 14.5 16.2C14.5 13.4 16.2 11.2 18 8Z"
+                fill="#D97706"
+              />
+              <path
+                d="M10.5 14.5C13.3 15.2 15.2 16.6 16.2 18.8C15.1 20.5 13 20.9 11.4 19.7C9.9 18.5 9.6 16.5 10.5 14.5Z"
+                fill="#F59E0B"
+              />
+              <path
+                d="M25.5 14.5C22.7 15.2 20.8 16.6 19.8 18.8C20.9 20.5 23 20.9 24.6 19.7C26.1 18.5 26.4 16.5 25.5 14.5Z"
+                fill="#F59E0B"
+              />
+              <path d="M12 24.5C14.5 23 21.5 23 24 24.5" stroke="#4A2C2A" stroke-width="2" stroke-linecap="round" />
+              <path d="M14.5 27.5H21.5" stroke="#4A2C2A" stroke-width="1.8" stroke-linecap="round" />
+            </svg>
+          </span>
+          <span class="brand-text">
+            <span class="brand-name footer-brand-name">Kesar Bakes</span>
+            <span class="brand-tagline footer-brand-tagline">Home Bakery</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          A fictional neighbourhood home bakery dedicated to warm, small-batch cakes, brownies,
+          cupcakes, and butter cookies made from scratch.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Our Menu</a></li>
+          <li><a href="#about">Why Choose Us</a></li>
+          <li><a href="#reviews">Customer Reviews</a></li>
+          <li><a href="#contact">Order Enquiry</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Contact (Fictional)</h3>
+        <ul class="footer-contact-list">
+          <li>12 Saffron Lane, Indiranagar<br />Bengaluru 560038 (Fictional Address)</li>
+          <li>Phone: +91 98765 00000</li>
+          <li>Email: hello@kesarbakes.example</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3 class="footer-heading">Follow Us</h3>
+        <p class="footer-social-note">Daily bakes &amp; custom cake stories:</p>
+        <div class="social-links">
+          <a href="#contact" class="social-link" aria-label="Kesar Bakes on Instagram (Placeholder)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="Kesar Bakes on Facebook (Placeholder)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+            </svg>
+          </a>
+          <a href="#contact" class="social-link" aria-label="Message Kesar Bakes (Placeholder)">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; <span id="currentYear">2026</span> Kesar Bakes. All rights reserved. Fictional home bakery demo.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
